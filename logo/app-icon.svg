@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title">
+  <title id="title">ScreenSwitch App Icon</title>
+  <defs>
+    <linearGradient id="bg-gradient" gradientUnits="userSpaceOnUse" x1="220" y1="880" x2="804" y2="144">
+      <stop offset="0%" stop-color="#1A294D"/>
+      <stop offset="100%" stop-color="#2B6BC7"/>
+    </linearGradient>
+  </defs>
+  <!-- macOS squircle background card -->
+  <rect x="86" y="86" width="852" height="852" rx="210" fill="url(#bg-gradient)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6"/>
+  <!-- Primary landscape display -->
+  <rect x="200" y="394" width="390" height="270" rx="34" fill="#FFFFFF" fill-opacity="0.95"/>
+  <!-- Primary display stand -->
+  <rect x="315" y="703" width="160" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.85"/>
+  <!-- Primary display active indicator dot -->
+  <circle cx="395" cy="529" r="35" fill="#297AE0"/>
+  <!-- Secondary portrait display -->
+  <rect x="642" y="319" width="184" height="425" rx="34" fill="#FFFFFF" fill-opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.90" stroke-width="22"/>
+</svg>

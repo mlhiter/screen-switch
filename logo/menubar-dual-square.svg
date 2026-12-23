@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">ScreenSwitch Symbol (Square)</title>
+  <g transform="translate(18, 38)">
+    <rect x="15" y="45" width="115" height="90" rx="18" fill="none" stroke="#111111" stroke-width="14"/>
+    <path d="M 50 157 H 95" fill="none" stroke="#111111" stroke-width="14" stroke-linecap="round"/>
+    <rect x="150" y="30" width="55" height="120" rx="15" fill="none" stroke="#111111" stroke-width="14"/>
+  </g>
+</svg>

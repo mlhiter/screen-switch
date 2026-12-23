@@ -1,6 +1,12 @@
-# ScreenSwitch
+<p align="center">
+  <img src="logo/app-icon.svg" alt="ScreenSwitch Logo" width="112" />
+</p>
 
-轻量级原生 macOS 菜单栏工具（Swift / AppKit / CoreGraphics，**零第三方依赖**），专为双屏 Mac 使用 ToDesk 远程办公设计：远程连接时一键或自动将双屏镜像合并为逻辑单屏，断开后自动恢复原来的扩展双屏布局与旋转角度。
+<h1 align="center">ScreenSwitch</h1>
+
+<p align="center">
+  轻量级原生 macOS 菜单栏工具（Swift / AppKit / CoreGraphics，<strong>零第三方依赖</strong>），专为双屏 Mac 使用 ToDesk 远程办公设计：远程连接时一键或自动将双屏镜像合并为逻辑单屏，断开后自动恢复原来的扩展双屏布局与旋转角度。
+</p>
 
 ## 核心特性
 
@@ -26,7 +32,18 @@
    - **动态拓扑同步**：监听 `CGDisplayRegisterReconfigurationCallback`、`NSApplication.didChangeScreenParametersNotification` 和 `NSWorkspace.didWakeNotification`，显示器拔插、休眠唤醒后自动刷新状态。
    - **安全保障**：所有显示配置均使用 `.forSession`，不篡改系统永久显示偏好；重启或注销必定自动回到系统原扩展配置。
 
-## 构建与安装
+## 下载安装
+
+推荐直接从 [GitHub Releases](https://github.com/mlhiter/screen-switch/releases) 下载最新预编译通用版本（支持 Apple Silicon 与 Intel Mac）：
+
+1. 下载 `ScreenSwitch-v1.0.0-macos-universal.zip` 并解压。
+2. 将 `ScreenSwitch.app` 拖入 `/Applications` 目录。
+3. 首次启动由于应用采用本地 ad-hoc 签名（未经过 Apple 公证），可在 Finder 中右键点击应用选择「打开」，或执行：
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/ScreenSwitch.app
+   ```
+
+## 从源码构建与安装
 
 环境要求：macOS 13.0+，已安装 Xcode Command Line Tools（`swift`、`iconutil`、`codesign`）。
 
@@ -62,7 +79,9 @@ swift test
 
 ```text
 .
+├── LICENSE
 ├── Package.swift
+├── logo/                                     # 应用图标与菜单栏图标 SVG/PNG 资源
 ├── Sources/
 │   ├── ScreenSwitchCore/
 │   │   ├── DisplayModels.swift               # 显示器指纹、模式/布局快照与持久化存储
@@ -83,3 +102,7 @@ swift test
     ├── build-app.sh                          # 一键编译、打包 .app、签名与安装脚本
     └── generate-icon.swift                   # 原生生成 AppIcon.icns 图标
 ```
+
+## License
+
+本项目基于 [MIT License](LICENSE) 开源。
